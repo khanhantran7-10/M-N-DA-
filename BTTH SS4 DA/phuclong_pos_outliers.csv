@@ -1,0 +1,15 @@
+﻿Order_Code,Store_Code,Store_Format,Order_Channel,Order_Date,Hour_Of_Day,Time_Slot,SKU,Item_Name,Category,Quantity,Unit_Price,Discount_Amount,Total_Amount,Payment_Type
+PL_ORD_10016,PL_STR_13,Street_Front,Take_Away,2024-10-17,17,Chiều (14:00-17:59),SKU_PL_25,Do uong dac biet PL 25,Specialty,4,52000,0,208000,Cash
+PL_ORD_10202,PL_STR_08,Kiosk_Express,Dine_In,2024-10-16,15,Chiều (14:00-17:59),SKU_PL_31,Do uong dac biet PL 31,Specialty,4,52000,0,208000,Cash
+PL_ORD_10249,PL_STR_07,Street_Front,Dine_In,2024-10-30,9,Sáng (06:00-10:59),SKU_PL_33,Do uong dac biet PL 33,Specialty,4,52000,0,208000,Momo
+PL_ORD_10383,PL_STR_06,Street_Front,GrabFood,2024-10-15,10,Sáng (06:00-10:59),SKU_PL_23,Do uong dac biet PL 23,Specialty,4,52000,0,208000,Momo
+PL_ORD_10405,PL_STR_01,Kiosk_Express,ShopeeFood,2024-10-06,16,Chiều (14:00-17:59),SKU_PL_16,Do uong dac biet PL 16,Specialty,4,52000,0,208000,Cash
+PL_ORD_10346,PL_STR_03,Kiosk_Express,Dine_In,2024-10-18,17,Chiều (14:00-17:59),SKU_PL_30,Do uong dac biet PL 30,Specialty,4,52000,5000,203000,Card
+PL_ORD_10355,PL_STR_13,Kiosk_Express,ShopeeFood,2024-10-11,10,Sáng (06:00-10:59),SKU_PL_22,Do uong dac biet PL 22,Specialty,4,52000,5000,203000,Cash
+PL_ORD_10294,PL_STR_12,Flagship_Mall,Dine_In,2024-10-09,11,Trưa (11:00-13:59),SKU_PL_03,Tra Vai Sen,Tra Trai Cay,4,50000,0,200000,Momo
+PL_ORD_10086,PL_STR_15,Flagship_Mall,ShopeeFood,2024-10-20,19,Tối (18:00-23:59),SKU_PL_23,Do uong dac biet PL 23,Specialty,4,52000,10000,198000,Momo
+PL_ORD_10273,PL_STR_11,Flagship_Mall,GrabFood,2024-10-15,16,Chiều (14:00-17:59),SKU_PL_29,Do uong dac biet PL 29,Specialty,4,52000,10000,198000,Momo
+PL_ORD_10299,PL_STR_05,Street_Front,Take_Away,2024-10-14,11,Trưa (11:00-13:59),SKU_PL_30,Do uong dac biet PL 30,Specialty,4,52000,10000,198000,Card
+PL_ORD_10354,PL_STR_08,Flagship_Mall,GrabFood,2024-10-09,12,Trưa (11:00-13:59),SKU_PL_29,Do uong dac biet PL 29,Specialty,4,52000,10000,198000,Card
+PL_ORD_10224,PL_STR_02,Street_Front,ShopeeFood,2024-10-25,17,Chiều (14:00-17:59),SKU_PL_03,Tra Vai Sen,Tra Trai Cay,4,50000,10000,190000,Card
+PL_ORD_10154,PL_STR_07,Street_Front,GrabFood,2024-10-25,18,Tối (18:00-23:59),SKU_PL_08,Matcha Latte Da,Da Xay & Latte,3,55000,0,165000,Momo
