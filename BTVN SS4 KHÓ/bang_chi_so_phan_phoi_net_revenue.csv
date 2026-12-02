@@ -1,0 +1,37 @@
+﻿Nhom_Chi_So,Chi_So,Gia_Tri,Don_Vi,Ghi_Chu
+1. Phân phối (Tập trung),Số quan sát (n),460,đơn hàng,Khớp Control Total
+1. Phân phối (Tập trung),Mean (Trung bình),69180.43,VNĐ,Cao hơn Median do đuôi phải
+1. Phân phối (Tập trung),Median (Trung vị / Q2),52000.00,VNĐ,Giá trị giữa phân phối
+1. Phân phối (Tập trung),Mode (Yếu vị),52000,VNĐ,Tần suất = 195 đơn (42.39%)
+1. Phân phối (Phân tán),Min,10000.00,VNĐ,Giá trị đơn nhỏ nhất
+1. Phân phối (Phân tán),Q1 (P25),52000.00,VNĐ,Phân vị thứ 25
+1. Phân phối (Phân tán),Q2 (P50),52000.00,VNĐ,Phân vị thứ 50 (Median)
+1. Phân phối (Phân tán),Q3 (P75),96000.00,VNĐ,Phân vị thứ 75
+1. Phân phối (Phân tán),P90,116400.00,VNĐ,Phân vị thứ 90
+1. Phân phối (Phân tán),P95,156000.00,VNĐ,Phân vị thứ 95
+1. Phân phối (Phân tán),Max,208000.00,VNĐ,Giá trị đơn lớn nhất
+1. Phân phối (Phân tán),Variance (ddof=1),1591490248.18,VNĐ²,Phương sai mẫu
+1. Phân phối (Phân tán),Std (ddof=1),39893.49,VNĐ,Độ lệch chuẩn mẫu
+1. Phân phối (Phân tán),IQR (Q3 - Q1),44000.00,VNĐ,Khoảng tứ phân vị
+1. Phân phối (Phân tán),CV ((Std/Mean)*100%),57.67,%,Hệ số biến thiên
+1. Phân phối (Hình dạng),Skewness (pandas .skew()),1.4883,hệ số,Lệch phải mạnh (Positive Skew)
+1. Phân phối (Hình dạng),Kurtosis (pandas .kurt()),2.1472,hệ số,Độ nhọn dư (Excess Kurtosis)
+2. Outliers (Tukey),Lower_Bound (Q1 - 1.5*IQR),-14000.00,VNĐ,Ngưỡng dưới Tukey
+2. Outliers (Tukey),Upper_Bound (Q3 + 1.5*IQR),162000.00,VNĐ,Ngưỡng trên Tukey
+2. Outliers (Tukey),Số đơn vượt Upper_Bound,14,đơn hàng,Chiếm 3.04% tổng số đơn
+2. Outliers (Tukey),Số đơn dưới Lower_Bound,0,đơn hàng,Không có outlier âm/thấp
+2. Outliers (Tukey),Tỷ trọng số đơn Outliers,3.04,%,14 / 460 đơn
+2. Outliers (Tukey),Tổng Net_Revenue nhóm Outliers,2793000,VNĐ,Chiếm 8.78% tổng doanh thu thuần
+2. Outliers (Tukey),Tỷ trọng doanh thu Outliers,8.78,%,Đóng góp doanh thu của nhóm Outliers
+3. Kiểm định độ nhạy,Mean_No_Outliers,65089.69,VNĐ,Mean khi loại 14 đơn Outliers (n=446)
+3. Kiểm định độ nhạy,Trimmed_Mean_5pct,66077.29,VNĐ,Trung bình cắt 5% hai đầu
+3. Kiểm định độ nhạy,Delta_Mean (Mean - Mean_No_Outliers),4090.75,VNĐ,Mức Outliers kéo tăng Mean
+3. Kiểm định độ nhạy,% Chênh lệch Mean so với Median,33.04,%,(Mean - Median) / Median * 100
+3. Kiểm định độ nhạy,% Chênh lệch Mean_No_Outliers so với Median,25.17,%,(Mean_No_Outliers - Median) / Median * 100
+3. Kiểm định độ nhạy,% Delta_Mean so với Median,7.87,%,Delta_Mean / Median * 100
+3. Phân nhóm Discount_Rate,Không giảm giá (0%) - Số đơn,396,đơn hàng,Tỷ trọng 86.09%
+3. Phân nhóm Discount_Rate,Không giảm giá (0%) - Mean / Median / Skewness,61674.24 / 52000.00 / 1.9819,VNĐ / VNĐ / hệ số,"Mean=61674.24, Median=52000.00, Skew=1.9819"
+3. Phân nhóm Discount_Rate,Giảm nhẹ (0% - 15%] - Số đơn,62,đơn hàng,Tỷ trọng 13.48%
+3. Phân nhóm Discount_Rate,Giảm nhẹ (0% - 15%] - Mean / Median / Skewness,119032.26 / 99000.00 / 0.7753,VNĐ / VNĐ / hệ số,"Mean=119032.26, Median=99000.00, Skew=0.7753"
+3. Phân nhóm Discount_Rate,Giảm mạnh (> 15%) - Số đơn,2,đơn hàng,Tỷ trọng 0.43%
+3. Phân nhóm Discount_Rate,Giảm mạnh (> 15%) - Mean / Median / Skewness,10000.00 / 10000.00 / N/A,VNĐ / VNĐ / hệ số,"Mean=10000.00, Median=10000.00, Skew=N/A"

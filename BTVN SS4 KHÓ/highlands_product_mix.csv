@@ -1,0 +1,31 @@
+product_id,product_name,category,cost_vnd,price_vnd,margin_rate
+PRD_001,Mon uong 1,Ca phe,15580,41000,62.0
+PRD_002,Mon uong 2,Ca phe,16340,43000,62.0
+PRD_003,Mon uong 3,Ca phe,17100,45000,62.0
+PRD_004,Mon uong 4,Ca phe,17860,47000,62.0
+PRD_005,Mon uong 5,Ca phe,18620,49000,62.0
+PRD_006,Mon uong 6,Ca phe,19380,51000,62.0
+PRD_007,Mon uong 7,Ca phe,20140,53000,62.0
+PRD_008,Mon uong 8,Ca phe,20900,55000,62.0
+PRD_009,Mon uong 9,Ca phe,21660,57000,62.0
+PRD_010,Mon uong 10,Ca phe,22420,59000,62.0
+PRD_011,Mon uong 11,Tra & Freeze,23180,61000,62.0
+PRD_012,Mon uong 12,Tra & Freeze,23940,63000,62.0
+PRD_013,Mon uong 13,Tra & Freeze,24700,65000,62.0
+PRD_014,Mon uong 14,Tra & Freeze,25460,67000,62.0
+PRD_015,Mon uong 15,Tra & Freeze,26220,69000,62.0
+PRD_016,Mon uong 16,Tra & Freeze,26980,71000,62.0
+PRD_017,Mon uong 17,Tra & Freeze,27740,73000,62.0
+PRD_018,Mon uong 18,Tra & Freeze,28500,75000,62.0
+PRD_019,Mon uong 19,Tra & Freeze,29260,77000,62.0
+PRD_020,Mon uong 20,Tra & Freeze,30020,79000,62.0
+PRD_021,Mon uong 21,Banh ngot,30780,81000,62.0
+PRD_022,Mon uong 22,Banh ngot,31540,83000,62.0
+PRD_023,Mon uong 23,Banh ngot,32300,85000,62.0
+PRD_024,Mon uong 24,Banh ngot,33060,87000,62.0
+PRD_025,Mon uong 25,Banh ngot,33820,89000,62.0
+PRD_026,Mon uong 26,Banh ngot,34580,91000,62.0
+PRD_027,Mon uong 27,Banh ngot,35340,93000,62.0
+PRD_028,Mon uong 28,Banh ngot,36100,95000,62.0
+PRD_029,Mon uong 29,Banh ngot,36860,97000,62.0
+PRD_030,Mon uong 30,Banh ngot,37620,99000,62.0
