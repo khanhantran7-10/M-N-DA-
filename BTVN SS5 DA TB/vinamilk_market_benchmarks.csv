@@ -1,0 +1,31 @@
+region,product_category,vinamilk_market_share_pct,market_growth_rate_pct,competitor_price_index,channel_penetration_pct
+Mien Bac,Sua Nuoc,48.5,7.0,0.97,81.5
+Mien Bac,Sua Chua,44.6,3.34,0.97,75.2
+Mien Bac,Sua Dac,43.3,2.94,1.05,65.2
+Mien Bac,Sua Bot,50.6,5.11,0.93,91.2
+Mien Bac,Nuoc Giai Khat,54.9,5.93,1.08,65.1
+Mien Bac,Kem,44.8,3.21,1.08,74.9
+Mien Trung,Sua Nuoc,53.0,6.88,0.98,80.4
+Mien Trung,Sua Chua,42.6,7.23,0.97,66.1
+Mien Trung,Sua Dac,51.3,7.74,1.02,87.2
+Mien Trung,Sua Bot,45.1,3.4,0.98,91.8
+Mien Trung,Nuoc Giai Khat,43.7,5.64,1.02,79.2
+Mien Trung,Kem,55.3,4.01,0.93,81.4
+Mien Nam,Sua Nuoc,46.2,5.91,1.03,67.6
+Mien Nam,Sua Chua,51.7,6.15,0.93,88.0
+Mien Nam,Sua Dac,52.6,6.18,1.05,74.7
+Mien Nam,Sua Bot,50.1,4.06,1.03,75.8
+Mien Nam,Nuoc Giai Khat,54.9,3.75,1.08,73.4
+Mien Nam,Kem,47.2,3.78,0.94,69.2
+Mien Tay,Sua Nuoc,43.3,5.61,0.94,67.9
+Mien Tay,Sua Chua,49.2,3.29,0.93,85.8
+Mien Tay,Sua Dac,53.0,5.57,1.03,76.8
+Mien Tay,Sua Bot,44.0,5.91,1.07,79.9
+Mien Tay,Nuoc Giai Khat,51.4,7.47,0.95,77.8
+Mien Tay,Kem,42.5,3.33,0.95,66.8
+Tay Nguyen,Sua Nuoc,42.5,7.02,0.96,70.0
+Tay Nguyen,Sua Chua,50.0,5.99,0.98,84.1
+Tay Nguyen,Sua Dac,47.2,3.2,0.97,91.1
+Tay Nguyen,Sua Bot,48.8,4.17,1.07,80.3
+Tay Nguyen,Nuoc Giai Khat,53.2,2.54,1.05,90.8
+Tay Nguyen,Kem,48.7,5.08,1.08,69.0
