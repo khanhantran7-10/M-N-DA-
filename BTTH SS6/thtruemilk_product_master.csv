@@ -1,0 +1,26 @@
+SKU,Product_Name,Category,Std_Cost,Base_Price,Actual_Avg_Price,Margin,Target_Margin_Pct,OOS_Rate,Shelf_Life_Months
+TH_SKU_01,Sua tuoi tiet trung TH 180ml,Sua tuoi tiet trung,225000,340000,334000,33.82,35.32,4.5,12
+TH_SKU_02,Sua tuoi thanh trung TH 1L,Sua tuoi thanh trung,265000,420000,410000,36.9,38.4,11.5,1
+TH_SKU_03,Sua chua an TH TopKid,Sua chua an,175000,285000,277000,38.6,40.1,5.2,2
+TH_SKU_04,Sua hat cao cap TH Macca Oc Cho,Sua hat cao cap,310000,520000,514000,40.38,41.88,6.5,9
+TH_SKU_05,Sua tuoi tiet trung It Duong 110ml,Sua tuoi tiet trung,165000,250000,250000,34.0,35.5,4.0,12
+TH_SKU_06,San pham TH Sua tuoi tiet trung 06,Sua tuoi tiet trung,210000,340000,341000,38.24,39.74,5.6,9
+TH_SKU_07,San pham TH Sua tuoi thanh trung 07,Sua tuoi thanh trung,180000,280000,280000,35.71,37.21,11.5,1
+TH_SKU_08,San pham TH Sua chua an 08,Sua chua an,180000,280000,280000,35.71,37.21,4.8,2
+TH_SKU_09,San pham TH Sua hat cao cap 09,Sua hat cao cap,290000,425000,419000,31.76,33.26,5.8,9
+TH_SKU_10,San pham TH Sua tuoi tiet trung 10,Sua tuoi tiet trung,180000,295000,286000,38.98,40.48,6.8,9
+TH_SKU_11,San pham TH Sua tuoi thanh trung 11,Sua tuoi thanh trung,180000,275000,274000,34.55,36.05,10.9,1
+TH_SKU_12,San pham TH Sua chua an 12,Sua chua an,290000,425000,415000,31.76,33.26,3.2,2
+TH_SKU_13,San pham TH Sua hat cao cap 13,Sua hat cao cap,250000,380000,373000,34.21,35.71,5.0,9
+TH_SKU_14,San pham TH Sua tuoi tiet trung 14,Sua tuoi tiet trung,180000,265000,261000,32.08,33.58,6.5,9
+TH_SKU_15,San pham TH Sua tuoi thanh trung 15,Sua tuoi thanh trung,250000,370000,369000,32.43,33.93,9.7,1
+TH_SKU_16,San pham TH Sua chua an 16,Sua chua an,290000,460000,460000,36.96,38.46,6.2,2
+TH_SKU_17,San pham TH Sua hat cao cap 17,Sua hat cao cap,250000,375000,371000,33.33,34.83,4.4,9
+TH_SKU_18,San pham TH Sua tuoi tiet trung 18,Sua tuoi tiet trung,250000,410000,411000,39.02,40.52,4.9,9
+TH_SKU_19,San pham TH Sua tuoi thanh trung 19,Sua tuoi thanh trung,180000,270000,271000,33.33,34.83,9.9,1
+TH_SKU_20,San pham TH Sua chua an 20,Sua chua an,250000,395000,392000,36.71,38.21,6.7,2
+TH_SKU_21,San pham TH Sua hat cao cap 21,Sua hat cao cap,180000,295000,297000,38.98,40.48,6.9,9
+TH_SKU_22,San pham TH Sua tuoi tiet trung 22,Sua tuoi tiet trung,290000,460000,459000,36.96,38.46,5.1,9
+TH_SKU_23,San pham TH Sua tuoi thanh trung 23,Sua tuoi thanh trung,210000,345000,340000,39.13,40.63,9.7,1
+TH_SKU_24,San pham TH Sua chua an 24,Sua chua an,290000,440000,441000,34.09,35.59,6.8,2
+TH_SKU_25,San pham TH Sua hat cao cap 25,Sua hat cao cap,250000,370000,361000,32.43,33.93,5.2,9
