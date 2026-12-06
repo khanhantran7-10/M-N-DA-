@@ -1,0 +1,6 @@
+﻿Metric,Calculated_Value,Target_Value,Difference,Unit,Status
+SUM(Prior_Revenue),100000.0,100000.0,0.0,triệu VNĐ,PASS
+SUM(Current_Revenue),91500.0,91500.0,0.0,triệu VNĐ,PASS
+SUM(Revenue_Variance),-8500.0,-8500.0,0.0,triệu VNĐ,PASS
+SUM(Current_Volume),255741.0,255741.0,0.0,thùng,PASS
+MEAN(OOS_Rate_Pct),6.831667,6.83,0.001667,%,PASS

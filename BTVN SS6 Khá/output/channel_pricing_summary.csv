@@ -1,0 +1,4 @@
+﻿Sales_Channel,Record_Count,Current_Volume,Prior_Revenue,Current_Revenue,Revenue_Variance,Revenue_Variance_Pct,Mean_Price_Discount_Pct,Weighted_Price_Discount_Pct,Mean_Price_Change_VND,Mean_Price_Change_Pct,Weighted_Price_Change_VND,Weighted_Price_Change_Pct,Mean_Actual_Margin_Pct,Mean_Target_Margin_Pct,Mean_Margin_Gap_Pct,Weighted_Actual_Margin_Pct,Mean_OOS_Rate_Pct
+TH True Mart,120,88449,33201.83,31376.166,-1825.664,-5.4987,1.4675,1.4023,-5425.0,-1.4675,-5140.92,-1.4023,35.7952,38.24,-2.4448,35.7488,6.3495
+Modern Trade (MT),120,78044,32765.345,27928.125,-4837.22,-14.7632,1.5523,1.5734,-5475.0,-1.5523,-5549.88,-1.5734,35.734,38.24,-2.506,35.7848,7.8797
+General Trade (GT),120,89248,34032.825,32195.709,-1837.116,-5.3981,1.4365,1.4503,-5291.67,-1.4365,-5375.53,-1.4503,35.8089,38.24,-2.4311,35.7988,6.2658

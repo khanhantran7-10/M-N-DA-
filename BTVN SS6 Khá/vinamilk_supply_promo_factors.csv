@@ -1,0 +1,31 @@
+region,channel_type,oos_rate_pct,trade_promo_budget_mil,competitor_discount_pct
+Dong Bang Song Hong,MT_SieuThi,4.5,190,7.0
+Bac Trung Bo,Online_Ecommerce,6.0,230,9.0
+Nam Trung Bo,GT_TruyenThong,7.5,270,11.0
+Dong Nam Bo,MT_SieuThi,9.0,310,13.0
+DBSCL,Online_Ecommerce,10.5,350,15.0
+Dong Bac Bo,GT_TruyenThong,12.0,150,17.0
+Dong Bang Song Hong,MT_SieuThi,13.5,190,5.0
+Bac Trung Bo,Online_Ecommerce,3.0,230,7.0
+Nam Trung Bo,GT_TruyenThong,4.5,270,9.0
+Dong Nam Bo,MT_SieuThi,6.0,310,11.0
+DBSCL,Online_Ecommerce,7.5,350,13.0
+Dong Bac Bo,GT_TruyenThong,9.0,150,15.0
+Dong Bang Song Hong,MT_SieuThi,10.5,190,17.0
+Bac Trung Bo,Online_Ecommerce,12.0,230,5.0
+Nam Trung Bo,GT_TruyenThong,13.5,270,7.0
+Dong Nam Bo,MT_SieuThi,3.0,310,9.0
+DBSCL,Online_Ecommerce,4.5,350,11.0
+Dong Bac Bo,GT_TruyenThong,6.0,150,13.0
+Dong Bang Song Hong,MT_SieuThi,7.5,190,15.0
+Bac Trung Bo,Online_Ecommerce,9.0,230,17.0
+Nam Trung Bo,GT_TruyenThong,10.5,270,5.0
+Dong Nam Bo,MT_SieuThi,12.0,310,7.0
+DBSCL,Online_Ecommerce,13.5,350,9.0
+Dong Bac Bo,GT_TruyenThong,3.0,150,11.0
+Dong Bang Song Hong,MT_SieuThi,4.5,190,13.0
+Bac Trung Bo,Online_Ecommerce,6.0,230,15.0
+Nam Trung Bo,GT_TruyenThong,7.5,270,17.0
+Dong Nam Bo,MT_SieuThi,9.0,310,5.0
+DBSCL,Online_Ecommerce,10.5,350,7.0
+Dong Bac Bo,GT_TruyenThong,12.0,150,9.0
