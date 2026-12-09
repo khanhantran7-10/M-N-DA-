@@ -1,0 +1,16 @@
+Service_Code,Service_Name,Min_Weight_Kg,Base_Weight_Kg,Base_Price_VND,Next_500g_Price_VND,Base_Price,Next_500g_Price,Zone_Type,SLA_Hours
+TF_NOI_TINH,Noi Tinh Tieu Chuan,0.0,2.0,16500,3000,16500,3000,Lien_Vung_Tiet_Kiem,72
+TF_NOI_VUNG,Lien Tinh Noi Vung,0.0,2.0,26000,4500,26000,4500,Lien_Vung_Tiet_Kiem,72
+TF_LIEN_VUNG,Lien Vung Chuyen Phat Nhanh,0.0,2.0,34000,7000,34000,7000,Lien_Vung_Tiet_Kiem,72
+TF_HOA_TOC,Hoa Toc Duong Hang Khong,0.0,1.0,45000,12000,45000,12000,Lien_Vung_Tiet_Kiem,72
+TF_TIET_KIEM,Duong Bo Tiet Kiem,0.0,5.0,38000,3500,38000,3500,Lien_Vung_Tiet_Kiem,72
+TF_SPECIAL_06,Bieu cuoc dac thu 6,0.0,2.0,28000,5000,28000,5000,Lien_Vung_Tiet_Kiem,72
+TF_SPECIAL_07,Bieu cuoc dac thu 7,0.0,2.0,28000,5000,28000,5000,Lien_Vung_Tiet_Kiem,72
+TF_SPECIAL_08,Bieu cuoc dac thu 8,0.0,2.0,28000,5000,28000,5000,Lien_Vung_Tiet_Kiem,72
+TF_SPECIAL_09,Bieu cuoc dac thu 9,0.0,2.0,28000,5000,28000,5000,Lien_Vung_Tiet_Kiem,72
+TF_SPECIAL_10,Bieu cuoc dac thu 10,0.0,2.0,28000,5000,28000,5000,Lien_Vung_Tiet_Kiem,72
+TF_SPECIAL_11,Bieu cuoc dac thu 11,0.0,2.0,28000,5000,28000,5000,Lien_Vung_Tiet_Kiem,72
+TF_SPECIAL_12,Bieu cuoc dac thu 12,0.0,2.0,28000,5000,28000,5000,Lien_Vung_Tiet_Kiem,72
+TF_SPECIAL_13,Bieu cuoc dac thu 13,0.0,2.0,28000,5000,28000,5000,Lien_Vung_Tiet_Kiem,72
+TF_SPECIAL_14,Bieu cuoc dac thu 14,0.0,2.0,28000,5000,28000,5000,Lien_Vung_Tiet_Kiem,72
+TF_SPECIAL_15,Bieu cuoc dac thu 15,0.0,2.0,28000,5000,28000,5000,Lien_Vung_Tiet_Kiem,72

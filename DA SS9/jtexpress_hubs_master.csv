@@ -1,0 +1,21 @@
+Hub_ID,Hub_Name,Province,Region,Capacity_Parcels_Day,Hub_Type
+HUB_HN_01,Mega Hub Ha Noi Me Linh,Ha Noi,Mien Bac,250000,Mega_Sorting_Center
+HUB_HN_02,Transit Hub Ha Noi Gia Lam,Ha Noi,Mien Bac,120000,Mega_Sorting_Center
+HUB_HP_01,Hub Hai Phong An Duong,Hai Phong,Mien Bac,80000,Mega_Sorting_Center
+HUB_DN_01,Mega Hub Da Nang Hoa Cam,Da Nang,Mien Trung,160000,Mega_Sorting_Center
+HUB_HUE_01,Hub Thua Thien Hue Huong Thuy,Thua Thien Hue,Mien Trung,60000,Mega_Sorting_Center
+HUB_HCM_01,Mega Hub TP.HCM Cu Chi,TP Ho Chi Minh,Mien Nam,320000,Mega_Sorting_Center
+HUB_HCM_02,Transit Hub TP.HCM Tan Binh,TP Ho Chi Minh,Mien Nam,180000,Mega_Sorting_Center
+HUB_BD_01,Hub Binh Duong Song Than,Binh Duong,Mien Nam,140000,Mega_Sorting_Center
+HUB_CT_01,Hub Can Tho Tra Noc,Can Tho,Mien Tay,95000,Mega_Sorting_Center
+HUB_DL_01,Hub Dak Lak Buon Ma Thuot,Dak Lak,Tay Nguyen,70000,Mega_Sorting_Center
+HUB_SUB_11,Hub Trung Chuyen 11,Vung Ve Tinh,Lien Vung,50000,Mega_Sorting_Center
+HUB_SUB_12,Hub Trung Chuyen 12,Vung Ve Tinh,Lien Vung,50000,Mega_Sorting_Center
+HUB_SUB_13,Hub Trung Chuyen 13,Vung Ve Tinh,Lien Vung,50000,Mega_Sorting_Center
+HUB_SUB_14,Hub Trung Chuyen 14,Vung Ve Tinh,Lien Vung,50000,Mega_Sorting_Center
+HUB_SUB_15,Hub Trung Chuyen 15,Vung Ve Tinh,Lien Vung,50000,Mega_Sorting_Center
+HUB_SUB_16,Hub Trung Chuyen 16,Vung Ve Tinh,Lien Vung,50000,Mega_Sorting_Center
+HUB_SUB_17,Hub Trung Chuyen 17,Vung Ve Tinh,Lien Vung,50000,Mega_Sorting_Center
+HUB_SUB_18,Hub Trung Chuyen 18,Vung Ve Tinh,Lien Vung,50000,Mega_Sorting_Center
+HUB_SUB_19,Hub Trung Chuyen 19,Vung Ve Tinh,Lien Vung,50000,Mega_Sorting_Center
+HUB_SUB_20,Hub Trung Chuyen 20,Vung Ve Tinh,Lien Vung,50000,Mega_Sorting_Center

@@ -1,0 +1,26 @@
+merchant_id,merchant_name,industry,contract_tier,api_webhook_url
+MERCH_001,Doi tac B2B 1,Thoi trang,VIP_TIER_2,https://api.partner1.com/webhook
+MERCH_002,Doi tac B2B 2,Thoi trang,VIP_TIER_3,https://api.partner2.com/webhook
+MERCH_003,Doi tac B2B 3,Thoi trang,VIP_TIER_1,https://api.partner3.com/webhook
+MERCH_004,Doi tac B2B 4,Thoi trang,VIP_TIER_2,https://api.partner4.com/webhook
+MERCH_005,Doi tac B2B 5,Thoi trang,VIP_TIER_3,https://api.partner5.com/webhook
+MERCH_006,Doi tac B2B 6,Thoi trang,VIP_TIER_1,https://api.partner6.com/webhook
+MERCH_007,Doi tac B2B 7,Thoi trang,VIP_TIER_2,https://api.partner7.com/webhook
+MERCH_008,Doi tac B2B 8,Thoi trang,VIP_TIER_3,https://api.partner8.com/webhook
+MERCH_009,Doi tac B2B 9,Thoi trang,VIP_TIER_1,https://api.partner9.com/webhook
+MERCH_010,Doi tac B2B 10,Thoi trang,VIP_TIER_2,https://api.partner10.com/webhook
+MERCH_011,Doi tac B2B 11,Thoi trang,VIP_TIER_3,https://api.partner11.com/webhook
+MERCH_012,Doi tac B2B 12,Thoi trang,VIP_TIER_1,https://api.partner12.com/webhook
+MERCH_013,Doi tac B2B 13,Thoi trang,VIP_TIER_2,https://api.partner13.com/webhook
+MERCH_014,Doi tac B2B 14,Thoi trang,VIP_TIER_3,https://api.partner14.com/webhook
+MERCH_015,Doi tac B2B 15,Thoi trang,VIP_TIER_1,https://api.partner15.com/webhook
+MERCH_016,Doi tac B2B 16,Thoi trang,VIP_TIER_2,https://api.partner16.com/webhook
+MERCH_017,Doi tac B2B 17,Thoi trang,VIP_TIER_3,https://api.partner17.com/webhook
+MERCH_018,Doi tac B2B 18,Thoi trang,VIP_TIER_1,https://api.partner18.com/webhook
+MERCH_019,Doi tac B2B 19,Thoi trang,VIP_TIER_2,https://api.partner19.com/webhook
+MERCH_020,Doi tac B2B 20,Thoi trang,VIP_TIER_3,https://api.partner20.com/webhook
+MERCH_021,Doi tac B2B 21,Thoi trang,VIP_TIER_1,https://api.partner21.com/webhook
+MERCH_022,Doi tac B2B 22,Thoi trang,VIP_TIER_2,https://api.partner22.com/webhook
+MERCH_023,Doi tac B2B 23,Thoi trang,VIP_TIER_3,https://api.partner23.com/webhook
+MERCH_024,Doi tac B2B 24,Thoi trang,VIP_TIER_1,https://api.partner24.com/webhook
+MERCH_025,Doi tac B2B 25,Thoi trang,VIP_TIER_2,https://api.partner25.com/webhook
