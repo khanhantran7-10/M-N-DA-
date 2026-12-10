@@ -1,0 +1,17 @@
+category_name,model,eval_weeks,eval_window,MAE,RMSE,MAPE_pct,Bias,MAE_improv_vs_Naive_pct,RMSE_improv_vs_Naive_pct,MAPE_improv_vs_Naive_pct,beat_naive_MAE,beat_naive_RMSE,beat_naive_MAPE,beat_naive_status,rank_by_MAE,rank_by_MAPE,cat_weekly_mean,cat_weekly_std,cat_CV_pct,cat_peak_to_trough
+Do uong & Banh keo,Naive,49,W04-W52,316.29,584.74,4.7162,-9.43,0.0,0.0,0.0,False,False,False,BASELINE,1,1,6504.67,694.26,10.67,1.552
+Do uong & Banh keo,WMA(3),49,W04-W52,363.48,619.66,5.4177,-10.96,-14.92,-5.97,-14.88,False,False,False,FAIL - BELOW NAIVE,3,3,6504.67,694.26,10.67,1.552
+Do uong & Banh keo,SES(0.3),49,W04-W52,436.33,660.13,6.4423,-16.45,-37.95,-12.89,-36.6,False,False,False,FAIL - BELOW NAIVE,4,4,6504.67,694.26,10.67,1.552
+Do uong & Banh keo,SES(0.6),49,W04-W52,351.77,598.34,5.2478,-11.0,-11.22,-2.33,-11.27,False,False,False,FAIL - BELOW NAIVE,2,2,6504.67,694.26,10.67,1.552
+Hoa my pham & Cham soc nha,Naive,49,W04-W52,243.2,387.61,4.8272,-4.06,0.0,0.0,0.0,False,False,False,BASELINE,1,1,4848.5,520.07,10.73,1.505
+Hoa my pham & Cham soc nha,WMA(3),49,W04-W52,264.87,434.33,5.2507,-0.7,-8.91,-12.05,-8.77,False,False,False,FAIL - BELOW NAIVE,3,3,4848.5,520.07,10.73,1.505
+Hoa my pham & Cham soc nha,SES(0.3),49,W04-W52,319.86,479.91,6.2666,-0.96,-31.52,-23.81,-29.82,False,False,False,FAIL - BELOW NAIVE,4,4,4848.5,520.07,10.73,1.505
+Hoa my pham & Cham soc nha,SES(0.6),49,W04-W52,257.65,417.17,5.1081,-1.49,-5.94,-7.62,-5.82,False,False,False,FAIL - BELOW NAIVE,2,2,4848.5,520.07,10.73,1.505
+Thuc pham che bien,Naive,49,W04-W52,334.96,643.84,4.0074,0.59,0.0,0.0,0.0,False,False,False,BASELINE,1,1,8157.13,910.76,11.17,1.608
+Thuc pham che bien,WMA(3),49,W04-W52,456.8,778.58,5.4294,-5.36,-36.37,-20.93,-35.48,False,False,False,FAIL - BELOW NAIVE,3,3,8157.13,910.76,11.17,1.608
+Thuc pham che bien,SES(0.3),49,W04-W52,554.39,852.31,6.5101,-15.27,-65.51,-32.38,-62.45,False,False,False,FAIL - BELOW NAIVE,4,4,8157.13,910.76,11.17,1.608
+Thuc pham che bien,SES(0.6),49,W04-W52,423.92,730.81,5.0444,-4.68,-26.56,-13.51,-25.88,False,False,False,FAIL - BELOW NAIVE,2,2,8157.13,910.76,11.17,1.608
+Thuc pham tuoi song,Naive,49,W04-W52,426.69,798.27,4.2397,5.51,0.0,0.0,0.0,False,False,False,BASELINE,1,1,9803.04,1034.36,10.55,1.52
+Thuc pham tuoi song,WMA(3),49,W04-W52,543.5,928.79,5.3527,6.99,-27.38,-16.35,-26.25,False,False,False,FAIL - BELOW NAIVE,3,3,9803.04,1034.36,10.55,1.52
+Thuc pham tuoi song,SES(0.3),49,W04-W52,632.33,987.94,6.1668,10.37,-48.19,-23.76,-45.45,False,False,False,FAIL - BELOW NAIVE,4,4,9803.04,1034.36,10.55,1.52
+Thuc pham tuoi song,SES(0.6),49,W04-W52,500.31,875.44,4.9397,6.83,-17.25,-9.67,-16.51,False,False,False,FAIL - BELOW NAIVE,2,2,9803.04,1034.36,10.55,1.52

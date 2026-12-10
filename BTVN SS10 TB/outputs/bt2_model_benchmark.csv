@@ -1,0 +1,5 @@
+model,eval_weeks,eval_window,MAE,RMSE,MAPE_pct,Bias,MAE_improv_vs_Naive_pct,RMSE_improv_vs_Naive_pct,MAPE_improv_vs_Naive_pct,beat_naive_MAE,beat_naive_RMSE,beat_naive_MAPE,beat_naive_status,rank_by_MAE,rank_by_MAPE
+Naive,49,W04-W52,974.37,2264.99,3.1899,-7.39,0.0,0.0,0.0,False,False,False,BASELINE,1,1
+WMA(3),49,W04-W52,1401.46,2672.74,4.5771,-10.03,-43.83,-18.0,-43.49,False,False,False,FAIL - BELOW NAIVE,3,3
+SES(0.3),49,W04-W52,1792.4,2909.77,5.8007,-22.31,-83.95,-28.47,-81.85,False,False,False,FAIL - BELOW NAIVE,4,4
+SES(0.6),49,W04-W52,1294.25,2522.8,4.227,-10.35,-32.83,-11.38,-32.52,False,False,False,FAIL - BELOW NAIVE,2,2

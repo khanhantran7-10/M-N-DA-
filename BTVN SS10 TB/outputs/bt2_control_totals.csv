@@ -1,0 +1,7 @@
+check_id,metric_name,formula_or_filter,expected_value,actual_value_exact,actual_value_rounded,difference,unit,status
+CT_01,Row count (Số dòng dữ liệu),COUNT(*),416.0,416.0,416.0,0.0,dòng,PASS
+CT_02,Column count (Số cột dữ liệu),COUNT(columns),11.0,11.0,11.0,0.0,cột,PASS
+CT_03,Unique weeks (Số tuần chuẩn 1..52),COUNT(DISTINCT week_seq),52.0,52.0,52.0,0.0,tuần,PASS
+CT_04,Tổng sản lượng toàn chuỗi,SUM(actual_sales_volume),1524294.0,1524294.0,1524294.0,0.0,đơn vị,PASS
+CT_05,Trung bình tuần lễ/Tết,MEAN(actual_sales_volume) WHERE is_holiday_week == 1,3781.8,3781.785714,3781.8,0.0,đơn vị/dòng,PASS
+CT_06,Trung bình tuần thường,MEAN(actual_sales_volume) WHERE is_holiday_week == 0,3645.9,3645.872222,3645.9,0.0,đơn vị/dòng,PASS
