@@ -1,0 +1,4 @@
+scenario_code,scenario_name,growth_pct,service_level_pct,z_score,lead_time_days,forecast_units_19d,forecast_daily_mean,demand_std_daily,estimated_revenue_vnd,estimated_gross_profit_vnd,safety_stock_units,rop_units,opening_inventory_units,recommended_po_units,total_supply_available,po_procurement_cost_vnd,safety_stock_capital_vnd
+Bear_Case,Kịch bản Thận trọng (Bear Case),2.0,90.0,1.2816,3,11140,586.32,181.06,423320000.0,93130400.0,402,2161,455,11087,11542,328618680.0,11915280.0
+Base_Case,Kịch bản Cơ sở (Base Case),8.0,95.0,1.6449,3,11796,620.84,191.71,448248000.0,98614560.0,546,2409,455,11887,12342,352330680.0,16183440.0
+Bull_Case,Kịch bản Tích cực (Bull Case),20.0,98.0,2.0537,3,13106,689.79,213.01,498028000.0,109566160.0,758,2827,455,13409,13864,397442760.0,22467120.0

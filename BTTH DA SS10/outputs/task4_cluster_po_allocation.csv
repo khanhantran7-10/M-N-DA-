@@ -1,0 +1,10 @@
+scenario_code,store_id,store_cluster,baseline_tet_units,forecast_units,store_std_daily,safety_stock_units,opening_stock_units,recommended_po_units,estimated_revenue_vnd
+Bear_Case,WMP_HCM_02,Residential_MiniMart,3013,3073,65.75,146,166,3053,116774000.0
+Base_Case,WMP_HCM_02,Residential_MiniMart,3013,3254,69.61,198,166,3286,123652000.0
+Bull_Case,WMP_HCM_02,Residential_MiniMart,3013,3616,77.35,275,166,3725,137408000.0
+Bear_Case,WMT_DN_03,Suburban_Store,2466,2515,42.72,95,140,2470,95570000.0
+Base_Case,WMT_DN_03,Suburban_Store,2466,2663,45.23,129,140,2652,101194000.0
+Bull_Case,WMT_DN_03,Suburban_Store,2466,2959,50.26,179,140,2998,112442000.0
+Bear_Case,WMT_HN_01,Urban_Supermarket,5443,5552,99.56,221,149,5624,210976000.0
+Base_Case,WMT_HN_01,Urban_Supermarket,5443,5878,105.42,300,149,6029,223364000.0
+Bull_Case,WMT_HN_01,Urban_Supermarket,5443,6532,117.13,417,149,6800,248216000.0
