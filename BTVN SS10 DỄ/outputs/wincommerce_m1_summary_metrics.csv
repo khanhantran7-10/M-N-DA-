@@ -1,0 +1,47 @@
+dataset,section,segment,record_count,avg_volume,total_volume,avg_revenue_vnd,total_revenue_vnd,seasonal_index,uplift_vs_baseline_pct,avg_inventory_units,inventory_to_sales_ratio,avg_stockout_sku,stockout_day_rate_pct,notes
+pos_daily_clean_365d,day_of_week_seasonality,Thứ 2,53,327.45,17355,13631283.0,722458000.0,0.922,-7.8,460.62,1.413,1.26,67.92,Ratio_to_mean=0.9296; Multiplicative_SI=0.9220
+pos_daily_clean_365d,day_of_week_seasonality,Thứ 3,52,318.38,16556,13253077.0,689160000.0,0.9098,-9.02,446.87,1.408,1.85,84.62,Ratio_to_mean=0.9039; Multiplicative_SI=0.9098
+pos_daily_clean_365d,day_of_week_seasonality,Thứ 4,52,323.77,16836,13469538.0,700416000.0,0.918,-8.2,456.77,1.409,1.81,75.0,Ratio_to_mean=0.9192; Multiplicative_SI=0.9180
+pos_daily_clean_365d,day_of_week_seasonality,Thứ 5,52,323.02,16797,13442346.0,699002000.0,0.902,-9.8,448.88,1.383,1.98,92.31,Ratio_to_mean=0.9170; Multiplicative_SI=0.9020
+pos_daily_clean_365d,day_of_week_seasonality,Thứ 6,52,320.48,16665,13342423.0,693806000.0,0.912,-8.8,442.9,1.372,1.9,78.85,Ratio_to_mean=0.9098; Multiplicative_SI=0.9120
+pos_daily_clean_365d,day_of_week_seasonality,Thứ 7,52,418.12,21742,17037077.0,885928000.0,1.2063,20.63,575.35,1.382,1.92,78.85,Ratio_to_mean=1.1870; Multiplicative_SI=1.2063
+pos_daily_clean_365d,day_of_week_seasonality,Chủ nhật,52,434.96,22618,17367077.0,903088000.0,1.2299,22.99,615.65,1.415,1.9,78.85,Ratio_to_mean=1.2348; Multiplicative_SI=1.2299
+pos_daily_clean_365d,weekend_vs_weekday,Ngày thường (T2-T6),261,322.64,84209,13428513.0,3504842000.0,0.916,0.0,451.25,1.397,1.76,79.69,Rev_uplift_vs_weekday=+0.00%
+pos_daily_clean_365d,weekend_vs_weekday,Cuối tuần (T7-CN),104,426.54,44360,17202077.0,1789016000.0,1.2109,32.2,595.5,1.398,1.91,78.85,Rev_uplift_vs_weekday=+28.10%
+pos_daily_clean_365d,promotion_overall,Không khuyến mãi (promo=0),312,327.11,102059,13738712.0,4286478000.0,0.9287,0.0,456.36,1.395,1.59,78.53,"Avg_price=42,000 VND; Rev_uplift=+0.00%"
+pos_daily_clean_365d,promotion_overall,Có khuyến mãi (promo=1),53,500.19,26510,19007170.0,1007380000.0,1.42,52.91,704.23,1.414,3.06,84.91,"Avg_price=38,000 VND; Rev_uplift=+38.35%"
+pos_daily_clean_365d,operational_regime_promo_controlled,1. Ngày thường (Không KM),246,309.86,76225,13014024.0,3201450000.0,0.8797,0.0,431.69,1.394,1.58,78.46,"Controlled_net_promo_vol=+17.13%, rev=+5.97%, elasticity=-1.80"
+pos_daily_clean_365d,operational_regime_promo_controlled,2. Cuối tuần ngoài Tết (Không KM),66,391.42,25834,16439818.0,1085028000.0,1.1112,26.32,548.3,1.398,1.62,78.79,"Controlled_net_promo_vol=+17.13%, rev=+5.97%, elasticity=-1.80"
+pos_daily_clean_365d,operational_regime_promo_controlled,3. Cuối tuần ngoài Tết (Có KM),34,458.47,15588,17421882.0,592344000.0,1.3016,47.96,633.62,1.394,1.82,76.47,"Controlled_net_promo_vol=+17.13%, rev=+5.97%, elasticity=-1.80"
+pos_daily_clean_365d,operational_regime_promo_controlled,4. Cao điểm Tết (Có KM),19,574.84,10922,21844000.0,415036000.0,1.6319,85.52,830.58,1.449,5.26,100.0,"Controlled_net_promo_vol=+17.13%, rev=+5.97%, elasticity=-1.80"
+pos_daily_clean_365d,pos_store_cluster_performance,Urban_Supermarket (WMT_HN_01),122,478.25,58346,19666590.0,2399324000.0,1.3577,35.77,664.29,1.389,1.86,82.79,Volume_share=45.38%; Total_stockout_sku_days=227
+pos_daily_clean_365d,pos_store_cluster_performance,Residential_MiniMart (WMP_HCM_02),122,318.69,38880,13101836.0,1598424000.0,0.9047,-9.53,449.42,1.407,1.66,74.59,Volume_share=30.24%; Total_stockout_sku_days=202
+pos_daily_clean_365d,pos_store_cluster_performance,Suburban_Store (WMT_DN_03),121,259.03,31343,10711653.0,1296110000.0,0.7354,-26.46,362.27,1.396,1.89,80.99,Volume_share=24.38%; Total_stockout_sku_days=229
+pos_daily_clean_365d,pos_monthly_seasonality,Tháng 01/2024,31,416.71,12918,16687871.0,517324000.0,1.183,18.3,575.84,1.376,2.77,80.65,POS daily series monthly index
+pos_daily_clean_365d,pos_monthly_seasonality,Tháng 02/2024,29,407.97,11831,16295931.0,472582000.0,1.1582,15.82,597.62,1.459,2.72,96.55,POS daily series monthly index
+pos_daily_clean_365d,pos_monthly_seasonality,Tháng 03/2024,31,345.35,10706,14373419.0,445576000.0,0.9804,-1.96,477.97,1.382,2.03,77.42,POS daily series monthly index
+pos_daily_clean_365d,pos_monthly_seasonality,Tháng 04/2024,30,339.2,10176,14059600.0,421788000.0,0.963,-3.7,471.03,1.395,1.57,83.33,POS daily series monthly index
+pos_daily_clean_365d,pos_monthly_seasonality,Tháng 05/2024,31,337.23,10454,13978065.0,433320000.0,0.9574,-4.26,467.1,1.395,1.68,87.1,POS daily series monthly index
+pos_daily_clean_365d,pos_monthly_seasonality,Tháng 06/2024,30,342.23,10267,14123133.0,423694000.0,0.9716,-2.84,465.83,1.362,1.33,73.33,POS daily series monthly index
+pos_daily_clean_365d,pos_monthly_seasonality,Tháng 07/2024,31,330.94,10259,13765742.0,426738000.0,0.9395,-6.05,474.77,1.432,1.74,80.65,POS daily series monthly index
+pos_daily_clean_365d,pos_monthly_seasonality,Tháng 08/2024,31,345.19,10701,14281355.0,442722000.0,0.98,-2.0,489.26,1.421,1.71,80.65,POS daily series monthly index
+pos_daily_clean_365d,pos_monthly_seasonality,Tháng 09/2024,30,335.6,10068,13952667.0,418580000.0,0.9527,-4.73,473.97,1.41,1.33,63.33,POS daily series monthly index
+pos_daily_clean_365d,pos_monthly_seasonality,Tháng 10/2024,31,339.71,10531,14143806.0,438458000.0,0.9644,-3.56,465.42,1.374,1.61,80.65,POS daily series monthly index
+pos_daily_clean_365d,pos_monthly_seasonality,Tháng 11/2024,30,340.8,10224,14084667.0,422540000.0,0.9675,-3.25,479.47,1.405,1.63,73.33,POS daily series monthly index
+pos_daily_clean_365d,pos_monthly_seasonality,Tháng 12/2024,30,347.8,10434,14351200.0,430536000.0,0.9874,-1.26,473.53,1.361,1.5,76.67,POS daily series monthly index
+seasonal_weekly_52w,holiday_vs_normal_week,Tuần thường (is_holiday_week=0),360,3645.87,1312514,,,0.995,0.0,,,,,Weeks=45; Avg_discount=4.10%
+seasonal_weekly_52w,holiday_vs_normal_week,Tuần Lễ/Tết (is_holiday_week=1),56,3781.79,211780,,,1.0321,3.73,,,,,Weeks=7; Avg_discount=15.13%
+seasonal_weekly_52w,seasonal_store_cluster,Suburban_Residential,208,3266.0,679327,,,0.8913,-10.87,,,,,Volume_share=44.57%
+seasonal_weekly_52w,seasonal_store_cluster,Urban_High_Density,208,4062.34,844967,,,1.1087,10.87,,,,,Volume_share=55.43%
+seasonal_weekly_52w,seasonal_monthly_index,Tháng 01,32,4812.69,154006,,,1.3134,31.34,,,,,Weeks=4; Designed_SI_mean=1.350
+seasonal_weekly_52w,seasonal_monthly_index,Tháng 02,32,3530.97,112991,,,0.9636,-3.64,,,,,Weeks=4; Designed_SI_mean=1.000
+seasonal_weekly_52w,seasonal_monthly_index,Tháng 03,40,3578.6,143144,,,0.9766,-2.34,,,,,Weeks=5; Designed_SI_mean=1.000
+seasonal_weekly_52w,seasonal_monthly_index,Tháng 04,32,3539.62,113268,,,0.966,-3.4,,,,,Weeks=4; Designed_SI_mean=1.000
+seasonal_weekly_52w,seasonal_monthly_index,Tháng 05,32,3814.72,122071,,,1.0411,4.11,,,,,Weeks=4; Designed_SI_mean=1.075
+seasonal_weekly_52w,seasonal_monthly_index,Tháng 06,40,3825.47,153019,,,1.044,4.4,,,,,Weeks=5; Designed_SI_mean=1.074
+seasonal_weekly_52w,seasonal_monthly_index,Tháng 07,32,3268.84,104603,,,0.8921,-10.79,,,,,Weeks=4; Designed_SI_mean=0.920
+seasonal_weekly_52w,seasonal_monthly_index,Tháng 08,32,3522.84,112731,,,0.9614,-3.86,,,,,Weeks=4; Designed_SI_mean=1.000
+seasonal_weekly_52w,seasonal_monthly_index,Tháng 09,32,3507.88,112252,,,0.9573,-4.27,,,,,Weeks=4; Designed_SI_mean=1.000
+seasonal_weekly_52w,seasonal_monthly_index,Tháng 10,40,3536.1,141444,,,0.965,-3.5,,,,,Weeks=5; Designed_SI_mean=1.000
+seasonal_weekly_52w,seasonal_monthly_index,Tháng 11,32,3577.31,114474,,,0.9763,-2.37,,,,,Weeks=4; Designed_SI_mean=1.000
+seasonal_weekly_52w,seasonal_monthly_index,Tháng 12,40,3507.28,140291,,,0.9572,-4.28,,,,,Weeks=5; Designed_SI_mean=1.000
