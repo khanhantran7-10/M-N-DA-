@@ -1,0 +1,17 @@
+﻿region_code,sales_channel,Revenue_Actual_Bil,Revenue_Budget_Bil,Revenue_Variance_Bil,Budget_Achievement_%,Gross_Profit_Bil,Gross_Margin_%,VIP_Customer_Count,Rev_per_VIP_Mil
+Mien Bac,Retail_Stores,147.41,144.46,2.95,102.04,27.31,18.53,5549,26.57
+Mien Bac,TT_ThuongMai,186.06,184.43,1.63,100.88,34.38,18.48,7337,25.36
+Mien Bac,Wholesale,170.11,174.26,-4.15,97.62,27.42,16.12,6595,25.79
+Mien Nam,Retail_Stores,212.92,220.07,-7.15,96.75,43.64,20.49,7493,28.42
+Mien Nam,TT_ThuongMai,133.89,133.83,0.06,100.04,29.92,22.34,4570,29.3
+Mien Nam,Wholesale,157.36,152.17,5.19,103.41,28.67,18.22,5604,28.08
+Mien Tay,Retail_Stores,183.09,183.97,-0.88,99.52,28.94,15.8,6219,29.44
+Mien Tay,TT_ThuongMai,127.32,129.76,-2.44,98.12,22.26,17.49,4139,30.76
+Mien Tay,Wholesale,224.83,223.59,1.24,100.55,46.49,20.68,7688,29.24
+Mien Trung,Retail_Stores,171.41,171.63,-0.22,99.87,34.6,20.19,6117,28.02
+Mien Trung,TT_ThuongMai,166.81,170.96,-4.15,97.57,35.93,21.54,6353,26.26
+Mien Trung,Wholesale,115.68,116.23,-0.55,99.53,23.05,19.93,4275,27.06
+Tay Nguyen,Retail_Stores,178.66,175.69,2.97,101.69,37.99,21.27,6512,27.44
+Tay Nguyen,TT_ThuongMai,149.78,154.14,-4.36,97.17,25.32,16.9,4995,29.99
+Tay Nguyen,Wholesale,121.37,116.69,4.68,104.01,15.95,13.14,4930,24.62
+GRAND TOTAL,ALL CHANNELS,2446.7,2451.88,-5.18,99.79,461.88,18.88,88376,27.69
