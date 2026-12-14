@@ -1,0 +1,21 @@
+category_group,holding_cost_per_unit_vnd,stockout_penalty_per_unit_vnd,lead_time_days,target_service_level
+Nhom hang 1,3700,15800,3,0.95
+Nhom hang 2,3900,16600,3,0.95
+Nhom hang 3,4100,17400,3,0.95
+Nhom hang 4,4300,18200,3,0.95
+Nhom hang 5,4500,19000,3,0.95
+Nhom hang 6,4700,19800,3,0.95
+Nhom hang 7,4900,20600,3,0.95
+Nhom hang 8,5100,21400,3,0.95
+Nhom hang 9,5300,22200,3,0.95
+Nhom hang 10,5500,23000,3,0.95
+Nhom hang 11,5700,23800,3,0.95
+Nhom hang 12,5900,24600,3,0.95
+Nhom hang 13,6100,25400,3,0.95
+Nhom hang 14,6300,26200,3,0.95
+Nhom hang 15,6500,27000,3,0.95
+Nhom hang 16,6700,27800,3,0.95
+Nhom hang 17,6900,28600,3,0.95
+Nhom hang 18,7100,29400,3,0.95
+Nhom hang 19,7300,30200,3,0.95
+Nhom hang 20,7500,31000,3,0.95
