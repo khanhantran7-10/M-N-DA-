@@ -1,4 +1,0 @@
-﻿Item_SKU,Item_Name,Category,Selling_Price,Cost_Price,Salvage_Value,Cu,Co,Days_Observed,Stockout_Days,Total_Order_Stock_Kg,Total_Actual_Demand_Kg,Total_Sold_Kg,Total_Wastage_Kg,Total_Lost_Sales_Kg,Total_Net_Profit,Total_Overage_Loss,Total_Underage_Loss,Total_Mismatch_Loss,Underage_to_Overage_Ratio,Critical_Ratio_Optimal_SL,Share_of_Total_Mismatch_Pct
-SKU_FRESH_03,Ca hoi Nauy tuoi nguyen con,Thủy Hải Sản,390000,280000,98000,110000,182000,364,178,30597.6,31379.5,29315.0,1282.6,2064.5,2991216800,233433200,227095000,460528200,0.9728,0.3767,60.51
-SKU_FRESH_01,Thit heo ba roi Vissan,Thịt Tươi,155000,115000,40250,40000,74750,364,175,40241.3,41519.6,38582.2,1659.1,2937.4,1419270275,124017725,117496000,241513725,0.9474,0.3486,31.73
-SKU_FRESH_05,Rau cai ngot Co.op Organic,Rau Củ,28000,18000,6300,10000,11700,364,205,50846.1,52678.5,48968.9,1877.2,3709.6,467725760,21963240,37096000,59059240,1.689,0.4608,7.76

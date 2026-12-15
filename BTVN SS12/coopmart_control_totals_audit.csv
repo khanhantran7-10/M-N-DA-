@@ -1,7 +1,0 @@
-﻿Metric,Computed_Total,Reference_Control_Total,Variance,Status
-Order_Stock_Kg,121685.0,121685.0,0.0,MATCH
-Actual_Demand_Kg,125577.6,125577.6,0.0,MATCH
-Sold_Kg,116866.1,116866.1,0.0,MATCH
-Wastage_Kg,4818.9,4818.9,0.0,MATCH
-Lost_Sales_Kg,8711.5,8711.5,0.0,MATCH
-Net_Daily_Profit,4878212835.0,4878212835.0,0.0,MATCH
