@@ -1,0 +1,46 @@
+Route_ID,Route_Name,Route_Type,Distance_Km,Standard_SLA_Hours,Toll_Fee_VND,Base_Transport_Cost_VND
+RT_HN_HCM,Ha Noi - TP Ho Chi Minh,Truc Bac Nam,1720,36.0,1850000,3200000
+RT_HN_DN,Ha Noi - Da Nang,Truc Bac Trung,760,18.0,950000,1950000
+RT_HCM_DN,TP Ho Chi Minh - Da Nang,Truc Nam Trung,960,22.0,1150000,2200000
+RT_HN_HP,Ha Noi - Hai Phong,Lien Tinh Phia Bac,120,3.5,280000,650000
+RT_HCM_CT,TP Ho Chi Minh - Can Tho,Tuyen Mien Tay,165,4.0,320000,750000
+RT_HCM_BD,TP Ho Chi Minh - Binh Duong,Noi Vung Dong Nam Bo,45,1.5,80000,350000
+RT_HN_TN,Ha Noi - Thai Nguyen,Lien Tinh Trung Du,85,2.0,120000,480000
+RT_DN_HUE,Da Nang - Thua Thien Hue,Duyen Hai Mien Trung,100,2.5,150000,520000
+RT_HCM_DL,TP Ho Chi Minh - Dak Lak,Tuyen Tay Nguyen,350,9.0,450000,1200000
+RT_SECONDARY_10,Tuyen van chuyen phu 10,Tuyen Nhanh,776,6.2,879685,1318108
+RT_SECONDARY_11,Tuyen van chuyen phu 11,Tuyen Nhanh,209,13.7,526712,1520271
+RT_SECONDARY_12,Tuyen van chuyen phu 12,Tuyen Nhanh,186,18.0,609259,2042086
+RT_SECONDARY_13,Tuyen van chuyen phu 13,Tuyen Nhanh,294,5.4,352472,553193
+RT_SECONDARY_14,Tuyen van chuyen phu 14,Tuyen Nhanh,707,7.1,557652,632105
+RT_SECONDARY_15,Tuyen van chuyen phu 15,Tuyen Nhanh,653,13.9,673956,1619753
+RT_SECONDARY_16,Tuyen van chuyen phu 16,Tuyen Nhanh,560,19.4,167215,577684
+RT_SECONDARY_17,Tuyen van chuyen phu 17,Tuyen Nhanh,447,4.0,194894,1350411
+RT_SECONDARY_18,Tuyen van chuyen phu 18,Tuyen Nhanh,221,6.6,835611,1899463
+RT_SECONDARY_19,Tuyen van chuyen phu 19,Tuyen Nhanh,635,10.8,861016,1625250
+RT_SECONDARY_20,Tuyen van chuyen phu 20,Tuyen Nhanh,252,15.6,394303,651065
+RT_SECONDARY_21,Tuyen van chuyen phu 21,Tuyen Nhanh,137,15.5,662643,1871184
+RT_SECONDARY_22,Tuyen van chuyen phu 22,Tuyen Nhanh,119,11.0,798410,596053
+RT_SECONDARY_23,Tuyen van chuyen phu 23,Tuyen Nhanh,348,14.9,286878,530126
+RT_SECONDARY_24,Tuyen van chuyen phu 24,Tuyen Nhanh,276,13.8,472266,2164503
+RT_SECONDARY_25,Tuyen van chuyen phu 25,Tuyen Nhanh,199,10.8,328980,1739505
+RT_SECONDARY_26,Tuyen van chuyen phu 26,Tuyen Nhanh,165,16.9,261496,739452
+RT_SECONDARY_27,Tuyen van chuyen phu 27,Tuyen Nhanh,609,13.1,795533,962574
+RT_SECONDARY_28,Tuyen van chuyen phu 28,Tuyen Nhanh,164,16.7,596915,1207459
+RT_SECONDARY_29,Tuyen van chuyen phu 29,Tuyen Nhanh,794,9.8,276670,1934637
+RT_SECONDARY_30,Tuyen van chuyen phu 30,Tuyen Nhanh,689,12.3,487211,2163254
+RT_SECONDARY_31,Tuyen van chuyen phu 31,Tuyen Nhanh,318,16.0,771894,863746
+RT_SECONDARY_32,Tuyen van chuyen phu 32,Tuyen Nhanh,443,4.1,437198,796195
+RT_SECONDARY_33,Tuyen van chuyen phu 33,Tuyen Nhanh,525,5.9,537896,1660580
+RT_SECONDARY_34,Tuyen van chuyen phu 34,Tuyen Nhanh,268,10.5,760256,585351
+RT_SECONDARY_35,Tuyen van chuyen phu 35,Tuyen Nhanh,236,4.7,812904,1784382
+RT_SECONDARY_36,Tuyen van chuyen phu 36,Tuyen Nhanh,485,16.2,166389,1521244
+RT_SECONDARY_37,Tuyen van chuyen phu 37,Tuyen Nhanh,182,3.1,338128,686942
+RT_SECONDARY_38,Tuyen van chuyen phu 38,Tuyen Nhanh,767,13.1,447514,1372881
+RT_SECONDARY_39,Tuyen van chuyen phu 39,Tuyen Nhanh,587,14.8,366174,800076
+RT_SECONDARY_40,Tuyen van chuyen phu 40,Tuyen Nhanh,755,7.6,622298,1364092
+RT_SECONDARY_41,Tuyen van chuyen phu 41,Tuyen Nhanh,344,18.9,790195,1950544
+RT_SECONDARY_42,Tuyen van chuyen phu 42,Tuyen Nhanh,138,13.1,674170,1783561
+RT_SECONDARY_43,Tuyen van chuyen phu 43,Tuyen Nhanh,190,13.7,465830,1229501
+RT_SECONDARY_44,Tuyen van chuyen phu 44,Tuyen Nhanh,528,3.1,397085,902449
+RT_SECONDARY_45,Tuyen van chuyen phu 45,Tuyen Nhanh,220,19.8,250331,1797971

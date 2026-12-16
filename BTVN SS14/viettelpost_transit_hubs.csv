@@ -1,0 +1,21 @@
+hub_id,hub_name,province,region,hub_type,warehouse_area_m2,daily_parcel_capacity,active_couriers_count,unit_cost_per_parcel_vnd
+VTP_HUB_01,Kho Trung Chuyen Quang Minh,Ha Noi,North,Mega_Hub,12000,18000,95,4200
+VTP_HUB_02,Buu Cuc Trung Tam Cau Giay,Ha Noi,North,Delivery_Hub,1800,4200,38,5500
+VTP_HUB_03,Buu Cuc Hoang Mai,Ha Noi,North,Delivery_Hub,1600,3800,32,5500
+VTP_HUB_04,Kho Trung Chuyen Hai Phong,Hai Phong,North,Regional_Hub,4500,7500,48,4800
+VTP_HUB_05,Buu Cuc Bac Ninh,Bac Ninh,North,Delivery_Hub,1500,3600,30,5500
+VTP_HUB_06,Kho Trung Chuyen Hoa Cam,Da Nang,Central,Mega_Hub,8500,12500,70,4200
+VTP_HUB_07,Buu Cuc Hai Chau,Da Nang,Central,Delivery_Hub,1400,3200,28,5500
+VTP_HUB_08,Buu Cuc Vinh Nghe An,Nghe An,Central,Regional_Hub,3200,5200,36,4800
+VTP_HUB_09,Buu Cuc Nha Trang,Khanh Hoa,Central,Delivery_Hub,1500,3400,29,5500
+VTP_HUB_10,Kho Trung Chuyen Tan Phu,TP.HCM,South,Mega_Hub,14000,22000,115,4200
+VTP_HUB_11,Buu Cuc Khu Vuc 11,TP.HCM,South,Delivery_Hub,1500,3500,30,5500
+VTP_HUB_12,Buu Cuc Khu Vuc 12,Ha Noi,North,Delivery_Hub,1500,3500,30,5500
+VTP_HUB_13,Buu Cuc Khu Vuc 13,Binh Dinh,Central,Delivery_Hub,1500,3500,30,5500
+VTP_HUB_14,Buu Cuc Khu Vuc 14,TP.HCM,South,Delivery_Hub,1500,3500,30,5500
+VTP_HUB_15,Buu Cuc Khu Vuc 15,Ha Noi,North,Delivery_Hub,1500,3500,30,5500
+VTP_HUB_16,Buu Cuc Khu Vuc 16,Binh Dinh,Central,Delivery_Hub,1500,3500,30,5500
+VTP_HUB_17,Buu Cuc Khu Vuc 17,TP.HCM,South,Delivery_Hub,1500,3500,30,5500
+VTP_HUB_18,Buu Cuc Khu Vuc 18,Ha Noi,North,Delivery_Hub,1500,3500,30,5500
+VTP_HUB_19,Buu Cuc Khu Vuc 19,Binh Dinh,Central,Delivery_Hub,1500,3500,30,5500
+VTP_HUB_20,Buu Cuc Khu Vuc 20,TP.HCM,South,Delivery_Hub,1500,3500,30,5500
