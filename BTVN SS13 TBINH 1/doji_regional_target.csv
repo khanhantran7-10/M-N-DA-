@@ -1,0 +1,31 @@
+Branch_ID,Branch_Name,Region,Province,Store_Tier,Monthly_Target_VND,Monthly_Rent_VND,Staff_Count,Security_Insurance_Cost_VND,Store_Area_Sqm,Target_Gross_Margin_Pct
+DOJI_BR_001,Trung tam Vang bac Trang suc DOJI 1,North,Ha Noi,Flagship_Tower,3756000000,170871489,32,42717872,85,19.3
+DOJI_BR_002,Trung tam Vang bac Trang suc DOJI 2,Central,Hai Phong,Flagship_Tower,1965000000,122526049,39,30631512,180,18.9
+DOJI_BR_003,Trung tam Vang bac Trang suc DOJI 3,South,Da Nang,Flagship_Tower,4575000000,339378767,32,84844691,85,20.7
+DOJI_BR_004,Trung tam Vang bac Trang suc DOJI 4,South,Hue,Flagship_Tower,2116000000,341560582,34,85390145,110,21.4
+DOJI_BR_005,Trung tam Vang bac Trang suc DOJI 5,South,TP Ho Chi Minh,Flagship_Tower,2311000000,239016542,23,59754135,110,21.2
+DOJI_BR_006,Trung tam Vang bac Trang suc DOJI 6,North,Can Tho,Hub_Center,971000000,278178642,30,69544660,240,19.4
+DOJI_BR_007,Trung tam Vang bac Trang suc DOJI 7,Central,Dak Lak,Hub_Center,629000000,276784358,37,69196089,140,17.6
+DOJI_BR_008,Trung tam Vang bac Trang suc DOJI 8,South,Ha Noi,Hub_Center,1617000000,288124205,14,72031051,180,21.8
+DOJI_BR_009,Trung tam Vang bac Trang suc DOJI 9,South,Hai Phong,Hub_Center,703000000,165918566,26,41479641,240,17.1
+DOJI_BR_010,Trung tam Vang bac Trang suc DOJI 10,South,Da Nang,Hub_Center,1328000000,108109762,43,27027440,140,16.8
+DOJI_BR_011,Trung tam Vang bac Trang suc DOJI 11,North,Hue,Hub_Center,647000000,281242698,27,70310674,140,17.8
+DOJI_BR_012,Trung tam Vang bac Trang suc DOJI 12,Central,TP Ho Chi Minh,Hub_Center,929000000,166270043,17,41567510,240,21.3
+DOJI_BR_013,Trung tam Vang bac Trang suc DOJI 13,South,Can Tho,Hub_Center,1577000000,260906634,33,65226658,180,19.4
+DOJI_BR_014,Trung tam Vang bac Trang suc DOJI 14,South,Dak Lak,Hub_Center,1065000000,151607358,27,37901839,140,20.6
+DOJI_BR_015,Trung tam Vang bac Trang suc DOJI 15,South,Ha Noi,Hub_Center,1402000000,174629913,18,43657478,180,21.5
+DOJI_BR_016,Trung tam Vang bac Trang suc DOJI 16,North,Hai Phong,Standard_Branch,1439000000,92999813,40,23249953,85,20.7
+DOJI_BR_017,Trung tam Vang bac Trang suc DOJI 17,Central,Da Nang,Standard_Branch,1455000000,341657492,38,85414373,110,19.7
+DOJI_BR_018,Trung tam Vang bac Trang suc DOJI 18,South,Hue,Standard_Branch,1129000000,182252395,36,45563098,180,20.3
+DOJI_BR_019,Trung tam Vang bac Trang suc DOJI 19,South,TP Ho Chi Minh,Standard_Branch,593000000,209462097,26,52365524,140,16.8
+DOJI_BR_020,Trung tam Vang bac Trang suc DOJI 20,South,Can Tho,Standard_Branch,678000000,99901535,14,24975383,180,21.5
+DOJI_BR_021,Trung tam Vang bac Trang suc DOJI 21,North,Dak Lak,Standard_Branch,858000000,166053565,18,41513391,180,21.2
+DOJI_BR_022,Trung tam Vang bac Trang suc DOJI 22,Central,Ha Noi,Standard_Branch,557000000,125928404,36,31482101,180,21.3
+DOJI_BR_023,Trung tam Vang bac Trang suc DOJI 23,South,Hai Phong,Standard_Branch,675000000,100250653,17,25062663,180,19.2
+DOJI_BR_024,Trung tam Vang bac Trang suc DOJI 24,South,Da Nang,Standard_Branch,917000000,346024547,42,86506136,180,19.5
+DOJI_BR_025,Trung tam Vang bac Trang suc DOJI 25,South,Hue,Standard_Branch,1417000000,196457300,22,49114325,110,21.7
+DOJI_BR_026,Trung tam Vang bac Trang suc DOJI 26,North,TP Ho Chi Minh,Standard_Branch,1284000000,197234103,15,49308525,180,17.0
+DOJI_BR_027,Trung tam Vang bac Trang suc DOJI 27,Central,Can Tho,Standard_Branch,593000000,135498628,24,33874657,180,21.6
+DOJI_BR_028,Trung tam Vang bac Trang suc DOJI 28,South,Dak Lak,Standard_Branch,1014000000,229610356,28,57402589,140,19.3
+DOJI_BR_029,Trung tam Vang bac Trang suc DOJI 29,South,Ha Noi,Standard_Branch,1357000000,160298174,18,40074543,240,17.8
+DOJI_BR_030,Trung tam Vang bac Trang suc DOJI 30,South,Hai Phong,Standard_Branch,523000000,234377848,43,58594462,180,16.9
